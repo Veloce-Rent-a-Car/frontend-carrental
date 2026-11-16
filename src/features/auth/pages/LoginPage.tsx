@@ -16,13 +16,13 @@ export function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-slate-50 px-4">
+    <div className="min-h-screen flex items-center justify-center px-4 py-10 login-screen">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-slate-900">Veloce Rent a Car</h1>
-          <p className="text-slate-500 mt-2">Faça login para acessar o sistema</p>
+          <h1 className="text-4xl font-extrabold text-white tracking-tight">Veloce Rent a Car</h1>
+          <p className="text-blue-100 mt-3">Faça login para acessar o sistema</p>
         </div>
-        <div className="card">
+        <div className="card login-card">
           {isRegister ? (
             <>
               <h2 className="text-xl font-semibold text-slate-900 mb-6 text-center">Criar conta</h2>
